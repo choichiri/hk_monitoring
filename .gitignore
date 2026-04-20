@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+venv/
+.venv/
+
+# Logs
+logs/
+
+# IDE
+.idea/
+
+# Config (민감 정보 포함)
+config/servers.ini
+config/telegram.ini
+config/database.ini
+
+# 기존 C 소스 (참고용)
+systemCheck/
+
+# Node modules
+node_modules/

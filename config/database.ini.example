@@ -1,0 +1,13 @@
+[SYSTEMCHECK]
+ipaddr = 127.0.0.1
+userid = root
+passwd = password
+dbname = hk_monitoring
+portno = 3306
+
+[hankyung_dev]
+ipaddr = 127.0.0.1
+userid = root
+passwd = password
+dbname = hankyung
+portno = 3306

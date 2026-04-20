@@ -1,0 +1,41 @@
+[DEV]
+host = 0.0.0.0
+port = 22
+user = your_user
+pass = your_password
+cmd = /home/your_user/checksystem.sh
+
+[BACK]
+host = 0.0.0.0
+port = 22
+user = your_user
+pass = your_password
+cmd = /home/your_user/checksystem.sh
+
+[REAL]
+host = 0.0.0.0
+port = 22
+user = your_user
+pass = your_password
+cmd = /home/your_user/checksystem.sh
+
+[DEV_DB]
+host = 0.0.0.0
+port = 22
+user = your_user
+pass = your_password
+cmd = /home/your_user/checksystem.sh
+
+[BACK_DB]
+host = 0.0.0.0
+port = 22
+user = your_user
+pass = your_password
+cmd = /home/your_user/checksystem.sh
+
+[REAL_DB]
+host = 0.0.0.0
+port = 22
+user = your_user
+pass = your_password
+cmd = /home/your_user/checksystem.sh
